@@ -1,0 +1,19 @@
+@baseUrl = http://localhost:3000
+
+POST {{baseUrl}}/Reservas/crear
+Content-Type: application/json
+
+{
+  "alojamiento_id": "0xbf5fe19f86834c46813a74d9e1e8a372",
+  "fecha_inicio": "2025-01-10",
+  "fecha_fin": "2025-01-15"
+}
+###
+
+PUT {{baseUrl}}/reservas/aprobar
+Content-Type: application/json
+
+{
+  "reserva_id": "UUID_DE_LA_RESERVA",
+  "estado": "confirmada"
+}

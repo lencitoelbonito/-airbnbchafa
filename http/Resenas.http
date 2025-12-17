@@ -1,0 +1,22 @@
+@baseUrl = http://localhost:3000
+
+
+### Crear reseña
+POST {{baseUrl}}/resenas/crear
+Content-Type: application/json
+
+{
+  "alojamiento_id": "0x00000000000000000000000000000000",
+  "usuario_id": "0x0c15973ee2de4251838be14af0e37718",
+  "calificacion": 5,
+  "comentario": "Muy buen lugar, limpio y cómodo"
+}
+
+
+### Consultar reseñas
+GET {{baseUrl}}/Resenas/consultar
+Content-Type: application/json
+
+{
+  "alojamiento_id": "UUID_DE_ALOJAMIENTO"
+}

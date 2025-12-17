@@ -1,0 +1,42 @@
+@baseUrl = http://localhost:3000
+@token =eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwdWJsaWNVc2VyIjp7ImlkIjoiOTA3MTUyNGUtM2IxZC00ZTc5LTk5MzItZDEyZTJjOGU3ZGQ2Iiwibm9tYnJlIjoib21hciIsInJvbGUiOjF9LCJpYXQiOjE3NjU3NDU2NTAsImV4cCI6MTc2NTc0OTI1MH0.-OSd8vyWJ7_KE5WoqvPOVnZn3HDqQkjNgU_k7uZ9zZs
+### Create alojamientos
+POST {{baseUrl}}/alojamiento/crear
+Content-Type: application/json
+
+{
+  "nombre": "Hotel transilvania",
+  "direccion": "Rumania",
+  "precio": "4870",
+  "activo": "True"
+}
+
+
+### Consultar alojamiento por id
+GET {{baseUrl}}/alojamiento/consultar
+Content-Type: application/json
+
+{
+    "id":"d871c0d9-19a8-4792-a630-927486830ec6"
+}
+
+### Consultar todos los alojamientos
+GET {{baseUrl}}/alojamiento/consultar
+Content-Type: application/json
+
+{
+}
+
+### Eliminar alojamiento
+
+DELETE {{baseUrl}}/alojamiento/eliminar
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "id": "54623b05-830a-4b7b-8271-390da1c3d75b"
+}
+
+
+
+
